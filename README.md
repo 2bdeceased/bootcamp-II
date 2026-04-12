@@ -174,7 +174,7 @@ Victor Lemes Pires
 
 ## Link do Repositório Público
 
-[https://github.com/YOUR_GITHUB_USERNAME/eduroutine](https://github.com/YOUR_GITHUB_USERNAME/eduroutine)
+(https://github.com/2bdeceased/bootcamp-II.git)
 
 ---
 
