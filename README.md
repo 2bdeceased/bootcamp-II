@@ -2,11 +2,11 @@
 
 Este é um organizador de rotina de estudos simples via CLI (Command Line Interface) para estudantes, desenvolvido em Python.
 
-## 📚 Descrição do Problema Real
+##  Descrição do Problema Real
 
 Muitos estudantes enfrentam dificuldades em gerenciar seu tempo e organizar suas tarefas de estudo de forma eficaz. A procrastinação, a falta de clareza sobre o que precisa ser feito e a ausência de um plano de estudos estruturado são problemas comuns que levam à baixa produtividade e ao estresse. Esta aplicação, **EduRoutine**, surge como uma ferramenta simples e acessível para auxiliar estudantes a organizar suas rotinas de estudo, promovendo um ambiente mais produtivo e menos estressante.
 
-## ✨ Proposta da Solução
+##  Proposta da Solução
 
 O EduRoutine é uma aplicação de linha de comando (CLI) desenvolvida em Python que permite aos usuários:
 
@@ -17,7 +17,7 @@ O EduRoutine é uma aplicação de linha de comando (CLI) desenvolvida em Python
 
 Com uma interface intuitiva e foco na simplicidade, o EduRoutine visa ser um aliado para estudantes que buscam mais controle sobre seus compromissos acadêmicos.
 
-## 🎯 Público-Alvo
+## Público-Alvo
 
 Estudantes de todos os níveis (ensino fundamental, médio, superior, cursos técnicos) que:
 
@@ -25,14 +25,14 @@ Estudantes de todos os níveis (ensino fundamental, médio, superior, cursos té
 *   Buscam uma ferramenta leve e direta para gerenciar seus estudos.
 *   Preferem interações via linha de comando.
 
-## 🚀 Funcionalidades Principais
+## Funcionalidades Principais
 
 *   `eduroutine add`: Adiciona uma nova tarefa de estudo.
 *   `eduroutine list`: Lista as tarefas existentes.
 *   `eduroutine done <ID>`: Marca uma tarefa como concluída.
 *   `eduroutine remove <ID>`: Remove uma tarefa.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 *   **Python**: Linguagem de programação principal.
 *   **Click**: Framework para criação de interfaces de linha de comando (CLI).
@@ -147,7 +147,7 @@ Agora você pode usar o comando `eduroutine` no terminal (com o ambiente virtual
 
 O projeto inclui uma pasta `.vscode` com configurações sugeridas para o VS Code, como o interpretador Python e configurações de depuração. Isso deve ser detectado automaticamente ao abrir a pasta.
 
-## 🧪 Como Rodar os Testes
+## Como Rodar os Testes
 
 Certifique-se de ter o `pytest` instalado (já incluído nas dependências). No diretório raiz do projeto, execute:
 
@@ -155,7 +155,7 @@ Certifique-se de ter o `pytest` instalado (já incluído nas dependências). No 
 pytest
 ```
 
-## 🧹 Como Rodar o Lint
+## Como Rodar o Lint
 
 Certifique-se de ter o `ruff` instalado (já incluído nas dependências). No diretório raiz do projeto, execute:
 
@@ -164,20 +164,20 @@ ruff check .
 ruff format .
 ```
 
-## 🔄 Versionamento Semântico
+## Versionamento Semântico
 
 A versão atual do projeto é `1.0.0`, seguindo o padrão [SemVer](https://semver.org/lang/pt-BR/). Você pode encontrar a versão no arquivo `pyproject.toml`.
 
-## 👤 Autor
+## Autor
 
-[Seu Nome Completo]
+Victor Lemes Pires
 
-## 🔗 Link do Repositório Público
+## Link do Repositório Público
 
 [https://github.com/YOUR_GITHUB_USERNAME/eduroutine](https://github.com/YOUR_GITHUB_USERNAME/eduroutine)
 
 ---
 
-## 📜 Licença
+## Licença
 
 Este projeto está licenciado sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
