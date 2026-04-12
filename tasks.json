@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "matematica ",
+        "description": "",
+        "category": "exatas ",
+        "due_date": "12/11/2026",
+        "status": "pendente",
+        "created_at": "2026-04-12 16:34:01"
+    },
+    {
+        "id": 2,
+        "title": "fisica",
+        "description": "",
+        "category": "exatas",
+        "due_date": "12",
+        "status": "pendente",
+        "created_at": "2026-04-12 16:53:32"
+    }
+]
